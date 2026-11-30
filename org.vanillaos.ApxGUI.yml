@@ -73,8 +73,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/simdutf/simdutf.git
-        tag: v9.5.0
-        commit: 9064366fa571fac03bcd28db35af597e97fba842
+        tag: v9.5.1
+        commit: 9392cd2a86fbf5639facf778f0da6888b19cb90b
         x-checker-data:
           type: anitya
           project-id: 378662

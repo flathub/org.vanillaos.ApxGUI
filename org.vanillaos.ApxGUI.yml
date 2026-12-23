@@ -59,8 +59,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/fastfloat/fast_float.git
-        tag: v9.0.1
-        commit: dd25733fc73159330a883da357632ca517e17703
+        tag: v9.0.2
+        commit: 59cafef0c72a1d341484d89675eb97ef39efb370
         x-checker-data:
           type: anitya
           project-id: 214353
